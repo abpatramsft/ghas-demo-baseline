@@ -8,6 +8,6 @@ jinja2==2.11.3
 werkzeug==2.0.1
 urllib3==1.26.4
 pillow==8.1.0
-numpy==1.19.4
+numpy==2.4.4
 paramiko==2.7.2
 setuptools==49.6.0
