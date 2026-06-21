@@ -1,7 +1,7 @@
 # VULNERABILITY: Dependabot will flag outdated/vulnerable packages
 flask==2.0.1
 flask-cors==3.0.10
-requests==2.25.1
+requests==2.33.1
 pyyaml==5.3.1
 cryptography==3.3.2
 jinja2==2.11.3
